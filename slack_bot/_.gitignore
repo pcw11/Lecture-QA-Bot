@@ -1,0 +1,13 @@
+# 비밀 · 키
+.env
+
+# 올리지 않는 자료 (README · CONTEXT 에 출처만 적음)
+my_data/
+index_my/
+slides.json
+notes.json
+
+# 다시 만들 수 있는 것
+venv/
+__pycache__/
+.langgraph_api/

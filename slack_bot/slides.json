@@ -1,0 +1,440 @@
+[
+ {
+  "week": 13,
+  "session": 1,
+  "page": 1,
+  "title": "최신인공지능 · 13주차 · 1교시"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 2,
+  "title": "학습 목표와 구성"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 3,
+  "title": "AI 뉴스 발표 §0"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 4,
+  "title": "1주차의 ✗ 네 개 — 지금 어디까지 §1"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 5,
+  "title": "9주차 tool_flow.py 다시 보기 §1"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 6,
+  "title": "도구가 또 필요하면? §1 · ★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 7,
+  "title": "두뇌와 조정자 §2"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 8,
+  "title": "ReAct — 사고 → 행동 → 관찰 → 반복 §2 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 9,
+  "title": "에이전트 그래프 한 장 §2"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 10,
+  "title": "코드 읽기 ① 도구 3개와 SYSTEM §3"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 11,
+  "title": "코드 읽기 ② State 와 agent 노드 §3"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 12,
+  "title": "코드 읽기 ③ 조립 §3 · ★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 13,
+  "title": "결과 예측 §3 · ★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 14,
+  "title": "9주차 vs 13주차 §3 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 15,
+  "title": "⚠ 바뀌지 않은 것 §3 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 16,
+  "title": "사전 구축 에이전트 create_agent §4"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 17,
+  "title": "왜 llama3.2:3b 인가 §5"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 18,
+  "title": "소형 모델 실패 모드 — 실측 §5 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 19,
+  "title": "리듀서를 빼면 --broken §5 · ★"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 20,
+  "title": "1교시 정리"
+ },
+ {
+  "week": 13,
+  "session": 1,
+  "page": 21,
+  "title": "다음 교시 예고 2교시"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 1,
+  "title": "최신인공지능 · 13주차 · 2교시"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 2,
+  "title": "학습 목표와 구성"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 3,
+  "title": "지금은 매번 처음부터 §1-1"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 4,
+  "title": "체크포인터 + thread_id §1-2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 5,
+  "title": "InMemorySaver — 체크포인터가 하는 일 §1-2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 6,
+  "title": "코드 읽기 — memory_agent.py §1-3"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 7,
+  "title": "예측해 보기 — 세 번 부르면 §1-4 · ★"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 8,
+  "title": "단기 기억 vs 장기 기억 §1-5"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 9,
+  "title": "슬랙 봇이라면 — thread_id 는 무엇으로? §1-6"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 10,
+  "title": "대화가 길어지면 §1-7"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 11,
+  "title": "9주차 방어 4종 — 다시 보기 §2-1"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 12,
+  "title": "interrupt 가 하는 일 §2-2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 13,
+  "title": "코드 읽기 — 위험한 도구 §2-3 · 1/2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 14,
+  "title": "코드 읽기 — 멈춘 뒤 재개하기 §2-3 · 2/2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 15,
+  "title": "⚠ 재개하면 노드가 처음부터 §2-4"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 16,
+  "title": "예측해 보기 — 승인 · 거부 · 주입 §2-5 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 17,
+  "title": "거부도 정상 흐름 — 그런데 §2-6"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 18,
+  "title": "승인 피로 — 모든 도구에 걸면 §2-7"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 19,
+  "title": "Time Travel — 과거 시점에서 다시 실행 §3-1"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 20,
+  "title": "실측 — 체크포인트는 지워지지 않는다 §3-2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 21,
+  "title": "RAG 의 세 단계 — Naive → Advanced → Agentic §4"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 22,
+  "title": "11주차 RAG 는 무조건 검색한다 §4-1"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 23,
+  "title": "Agentic RAG — 판단 · 평가 · 재작성 §4-2"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 24,
+  "title": "코드 읽기 — 판단 노드와 라우터 §4-3"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 25,
+  "title": "예측해 보기 — 어느 경로로 갈까 §4-4 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 26,
+  "title": "판단에도 비용이 든다 §4-5"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 27,
+  "title": "Tree of Thoughts — 펼치고 · 평가하고 · 고른다 §5"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 28,
+  "title": "핵심 정리"
+ },
+ {
+  "week": 13,
+  "session": 2,
+  "page": 29,
+  "title": "참고 문헌 · 다음 교시"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 1,
+  "title": "최신인공지능 · 13주차 · 3교시"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 2,
+  "title": "학습 목표와 실습 구성"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 3,
+  "title": "가장 오래 걸리는 것을 먼저 걸어 두기 §0"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 4,
+  "title": "도구 호출 모델 확인 §0"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 5,
+  "title": "실습 1 — ReAct 에이전트 §1-1"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 6,
+  "title": "실습 1 — Q2 인사에도 도구를 불렀다 §1-2"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 7,
+  "title": "실습 1 — 리듀서를 빼면 · create_agent §1-3"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 8,
+  "title": "실습 2 — 같은 thread 는 기억, 다른 thread 는 모른다 §2"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 9,
+  "title": "실습 3 — 위험한 도구 앞에서 멈추기 §3-1 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 10,
+  "title": "실습 3 — approve §3-2"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 11,
+  "title": "실습 3 — reject — 거부도 정상 흐름 §3-3"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 12,
+  "title": "실습 3 — --injection: 모델이 속았다 §3-4 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 13,
+  "title": "실습 3 의 결론 한 문장"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 14,
+  "title": "실습 4 — Agentic RAG 경로 공개 §4-1 · ★"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 15,
+  "title": "실습 4 — 같은 질문, 두 경로 §4-2 · ★★"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 16,
+  "title": "실습 4 — 판단 노드에서 읽어낼 것 §4-3"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 17,
+  "title": "(선택) 타임 트래블 — time_travel.py §4-4"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 18,
+  "title": "루프가 실제로 나면 이렇게 보인다"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 19,
+  "title": "미니 프로젝트 — 오늘 것을 붙이는 세 자리 §5-1"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 20,
+  "title": "미니 프로젝트 중간 점검 체크리스트 §5-2 · 변경 11-25"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 21,
+  "title": "중간 점검 진행 방식 §5-3"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 22,
+  "title": "오늘 실습에서 확인한 것"
+ },
+ {
+  "week": 13,
+  "session": 3,
+  "page": 23,
+  "title": "14주차 예고"
+ }
+]
