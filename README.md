@@ -1,4 +1,4 @@
-**# 강의노트 봇 (Lecture QA Bot)
+# 강의노트 봇 (Lecture QA Bot)
 
 
 
